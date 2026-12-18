@@ -25,8 +25,58 @@ export function Impact() {
 function CinematicIntro() {
   return (
     <div className="relative">
+          {/* Content — left side */}
+<div className="relative z-10 pt-0 lg:pt-12">
+          {/* Masthead — NOW USING SECTIONLABEL */}
+        <motion.div
+          initial={{ opacity: 0, x: -20 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          className="relative z-20" /* ✅ Force above the image */
+        >
+          <SectionLabel label={IMPACT.label} />
+        </motion.div>
+
+        {/* Headline */}
+        <h1 className="relative z-20 mt-10 max-w-6xl text-[clamp(1.75rem,4.5vw,3.25rem)] leading-[1.05] font-light tracking-[-0.03em] lg:max-w-2xl">
+          <span className="block overflow-hidden text-white">
+            <motion.span
+              initial={{ y: '100%' }}
+              whileInView={{ y: 0 }}
+              viewport={{ once: true, margin: '-80px' }}
+              transition={{ duration: 1, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+              className="block"
+            >
+              Engineering Ideas Into
+            </motion.span>
+          </span>
+          <span className="block overflow-hidden italic">
+            <motion.span
+              initial={{ y: '100%' }}
+              whileInView={{ y: 0 }}
+              viewport={{ once: true, margin: '-80px' }}
+              transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+              className="block text-silver-gradient"
+            >
+              Real-World Solutions.
+            </motion.span>
+          </span>
+        </h1>
+
+        {/* Intro */}
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.9, delay: 0.5 }}
+          className="mt-2 max-w-2xl border-t border-border pt-6 text-sm leading-relaxed text-text-secondary md:text-base"
+        >
+          {IMPACT.intro}
+        </motion.p>
+      </div>
       {/* Full-bleed hero image — spans right half, bleeds into black left */}
-      <div className="absolute -right-6 top-0 hidden h-[520px] w-[65%] lg:block xl:-right-10">
+      <div className="absolute -right-6 top-0 hidden h-[400px] w-[65%] lg:block xl:-right-10">
         {/* Image */}
         <div className="relative h-full w-full overflow-hidden">
           <img
@@ -42,56 +92,6 @@ function CinematicIntro() {
           {/* Subtle grid overlay */}
           <div className="pointer-events-none absolute inset-0 grid-engineering opacity-20 mix-blend-overlay" />
         </div>
-      </div>
-      {/* Content — left side */}
-<div className="relative z-10 pt-0 lg:pt-12">
-          {/* Masthead — NOW USING SECTIONLABEL */}
-        <motion.div
-          initial={{ opacity: 0, x: -20 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="relative z-20" /* ✅ Force above the image */
-        >
-          <SectionLabel label={IMPACT.label} />
-        </motion.div>
-
-        {/* Headline */}
-        <h1 className="relative z-20 mt-10 max-w-3xl text-[clamp(1.75rem,4.5vw,3.25rem)] leading-[1.05] font-light tracking-[-0.03em] lg:max-w-2xl">
-          <span className="block overflow-hidden text-white">
-            <motion.span
-              initial={{ y: '100%' }}
-              whileInView={{ y: 0 }}
-              viewport={{ once: true, margin: '-80px' }}
-              transition={{ duration: 1, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-              className="block"
-            >
-              Leading Projects
-            </motion.span>
-          </span>
-          <span className="block overflow-hidden italic">
-            <motion.span
-              initial={{ y: '100%' }}
-              whileInView={{ y: 0 }}
-              viewport={{ once: true, margin: '-80px' }}
-              transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-              className="block text-silver-gradient"
-            >
-              Solving Challenges.
-            </motion.span>
-          </span>
-        </h1>
-
-        {/* Intro */}
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.9, delay: 0.5 }}
-          className="mt-10 max-w-md border-t border-border pt-6 text-sm leading-relaxed text-text-secondary md:text-base"
-        >
-          {IMPACT.intro}
-        </motion.p>
       </div>
     </div>
   );
@@ -272,19 +272,19 @@ function ProjectCard({
       <div className="flex flex-1 flex-col gap-4 px-5 py-5">
         <div className="flex-1">
           <p className="mb-2 font-mono text-[9px] tracking-[0.3em] text-silver-dark uppercase">
-            The Challenge
+            Description
           </p>
           <p className="text-[13px] leading-relaxed text-text-secondary">
-            {card.challenge}
+            {card.description}
           </p>
         </div>
 
         <div className="mt-auto border-t border-silver-dark/40 pt-3">
           <p className="mb-1.5 font-mono text-[9px] tracking-[0.3em] text-silver-mid uppercase">
-            Leadership Value
+            Key Areas
           </p>
           <p className="text-[13px] italic leading-relaxed text-text-secondary">
-            {card.leadership}
+            {card.keyArea}
           </p>
         </div>
       </div>

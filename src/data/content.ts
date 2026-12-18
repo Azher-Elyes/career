@@ -20,11 +20,11 @@ export const HERO = {
   name: 'Mohamed Elyes Azher',
   category: 'Management · Quality · Operations · Engineering',
   headline: {
-    line1: 'Leadership First.',
-    line2: 'Engineering as Leverage.',
+    line1: 'Quality Engineering',
+    line2: 'Technical Expertise',
   },
   statement:
-    'I bring together operational coordination, industrial quality and international supplier representation with a strong foundation in electrical electronic engineering and Software engineering enabling me to align stakeholders, navigate complex challenges and turn technical understanding into effective action.',
+    'I bridge international supplier representation, automotive quality engineering and technical problem-solving. Combining industrial field experience with multidisciplinary engineering expertise, I drive customer quality, coordinate complex investigations and connect technical solutions with operational objectives.',
   currentRole: {
     title: 'Resident Engineer | Company Representative',
     meta: '· Tianma Microelectronics',
@@ -41,69 +41,57 @@ export const HERO = {
 export const ABOUT_ME = {
   label: 'Beyond the job title',
   headline: 'An Engineer by Foundation.',
-  subheadline: 'A Leader by Mindset.',
+  subheadline: 'Quality Specialist by Experience.',
   intro: [
-    'I am a management-oriented engineering professional with a strong focus on quality, operations, and industrial performance. My background combines Electrical & Electronics Engineering with ongoing Software Engineering studies, allowing me to bridge industrial systems and digital technologies.',
-    'Currently, as a Resident Engineer representing HannStar at Visteon, I operate at the intersection of management, quality, and engineering. I coordinate stakeholders, manage customer requirements, and drive critical technical issues toward resolution while aligning customer and supplier teams.',
-    'My engineering foundation allows me to understand complex technical challenges, while my industrial experience has developed my ability to coordinate people, manage priorities, and turn technical problems into actionable solutions.',
+    'My professional foundation combines Electrical & Electronic Engineering with advanced studies in Computer Engineering, complemented by practical experience in automotive quality and industrial operations.',
+    'Through international supplier representation at customer manufacturing site, I work at the intersection of customer and supplier operations, coordinating stakeholders, managing quality concerns and driving technical investigations, containment and corrective actions.',
+    'Behind my quality experience lies strong technical depth. My expertise spans automotive display technology, electronics, microelectronics and embedded systems, enabling me to understand product-level challenges and connect findings with customer requirements and quality objectives.',
   ],
 };
 
 export const PHILOSOPHY = {
   label: 'My Philosophy',
-  headline: ['Leadership First.', 'Engineering as Leverage.'],
+  headline: ['Quality First.', 'Engineering at the Core.'],
   body: [
-    'Technical knowledge is not the destination. It is the foundation for better decisions, stronger coordination and effective leadership.',
+    'Quality goes beyond meeting requirements. It requires understanding products, identifying root causes and making informed decisions. I believe technical expertise is essential to effective quality management, engineering analysis, customer expectations and manufacturing objectives.',
   ],
   signature: 'Mohamed Elyes Azher',
 };
 
 export const WHAT_I_BRING = {
   label: 'What I Bring',
-cards: [
-  {
-    title: 'Leadership',
-    description:
-      'Aligning people, stakeholders, and priorities toward shared goals.',
-    icon: 'Users',
-  },
-  {
-    title: 'Customer relation',
-    description:
-      'Building relationships and aligning expectations with capability.',
-    icon: 'Handshake',
-  },
-  {
-    title: 'Quality',
-    description:
-      'Structured problem solving, continuous improvement, and risk control.',
-    icon: 'ShieldCheck',
-  },
-  {
-    title: 'Operations',
-    description:
-      'Turning plans into execution through efficient, sustainable coordination.',
-    icon: 'Cog',
-  },
-  {
-    title: 'Technical Depth',
-    description:
-      'Understanding complex systems to make informed, effective decisions.',
-    icon: 'CircuitBoard',
-  },
-  {
-    title: 'Digital Transformation',
-    description:
-      'Using technology, data, and AI to improve how organizations operate.',
-    icon: 'Cloud',
-  },
-],
+  cards: [
+    {
+      title: 'International Representation',
+      description:
+        'Representing international suppliers within customer organizations, building trusted partnerships, aligning expectations and strengthening customer–supplier collaboration.',
+      icon: 'Globe',
+    },
+    {
+      title: 'Quality Management',
+      description:
+        'Driving product and customer quality through structured problem-solving, complaint management, root cause analysis and effective corrective actions.',
+      icon: 'ShieldCheck',
+    },
+    {
+      title: 'Operations & Execution',
+      description:
+        'Turning priorities into results through cross-functional coordination, efficient field operations, disciplined follow-up and reliable execution.',
+      icon: 'ClipboardList',
+    },
+    {
+      title: 'Technical Depth',
+      description:
+        'Combining electrical, electronics, embedded systems and computer engineering knowledge to understand complex products, investigate failures and deliver practical technical solutions.',
+      icon: 'CircuitBoard',
+    },
+  ],
 };
 
 export const JOURNEY = {
   label: 'My Journey',
   headline: ['From Education to Impact'],
-  intro: 'A journey shaped by curiosity, discipline, and continuous growth from engineering fundamentals to real-world responsibility, from technical foundations to leadership in action. Each step has expanded my perspective, strengthened my capabilities, and brought me closer to the professional I am building a leader who uses engineering as leverage to create impact.',
+  intro: 'A journey shaped by curiosity, discipline, and continuous growth from engineering fundamentals to real-world responsibility.',
   closing: {
     label: '',
     headline: 'Different Steps  →  Same Goal',
@@ -140,30 +128,12 @@ export const JOURNEY = {
       subtitleUrl: 'https://isetn.rnu.tn/',
       detail: "Bachelor's Degree: Electrical & Electronics Engineering",
       description:
-        'My engineering foundation began here, building a solid understanding of electrical systems, electronics, automation, and industrial technologies. Through academic projects and practical experience, I developed a structured approach to analysis, problem-solving, and technical decision-making skills that would later become the foundation for my work across display technology.',
+        'My engineering foundation began here, Building a strong foundation in electrical systems, electronic circuits, embedded systems, microcontrollers, automation and control engineering. This stage developed my hardware and programming fundamentals, preparing me to explore broader areas of computer and software engineering.',
       image: 'iset-nabeul.jpg',
     },
     {
       id: '02',
       side: 'right',
-      type: 'project',
-      typeLabel: '',
-      icon: 'IconCodeCircle2Filled',
-      date: 'Jan – Jun 2024',
-      title: 'Graduation Project',
-      subtitle: 'ISET Nabeul & ETELEC ',
-      subtitleLinks: [
-        { label: 'ISET Nabeul', url: 'https://isetn.rnu.tn/' },
-        { label: 'ETELEC ', url: 'https://www.etelec.com.tn/' },
-      ],
-      detail: 'Graduation Project: Intelligent Autonomous Robot',
-      description:
-        'Developed an intelligent autonomous robotic system combining 6-DOF robotic arm manipulation, autonomous navigation, and real-time decision-making using ROS 2. Designed supporting desktop and mobile applications for real-time monitoring, teleoperation, and task execution, creating an integrated system that connected robotics, software, perception, and autonomous control.',
-      image: 'ros2-robot.jpg',
-    },
-    {
-      id: '03',
-      side: 'left',
       type: 'education',
       typeLabel: "",
       icon: 'IconSchoolFilled',
@@ -171,15 +141,15 @@ export const JOURNEY = {
       title: "Engineering Degree",
       subtitle: 'ITEAM University',
       subtitleUrl: 'https://iteam-univ.tn/',
-      detail: 'Engineering Degree: Software engineering',
+      detail: 'MSC: Computer Science Engineering',
       description:
-        'Expanding my technical foundation into software engineering, system architecture, AI, and digital solutions.The program strengthens my capabilities in full-stack development, system integration, automation, cloud technologies, and intelligent systems, broadening my ability to connect software with real-world engineering and industrial challenges.',
+        'Building on my hardware engineering foundation, I expanded into software engineering, programming, system architecture, databases, AI and modern computing technologies, broadening my expertise from hardware and embedded systems to advanced software-driven solutions for real-world challenges.',
       image: 'iteam.jpg',
       current: true,
     },
     {
-      id: '04',
-      side: 'right',
+      id: '03',
+      side: 'left',
       type: 'work',
       typeLabel: '',
       icon: 'IconBriefcaseFilled',
@@ -189,12 +159,12 @@ export const JOURNEY = {
       subtitleUrl: 'https://www.etelec.com.tn/',
       detail: 'Electrical engineer',
       description:
-        'Managed projects across the full electrical project lifecycle, from AutoCAD design and technical preparation to cost estimation, site supervision, and execution quality. Handled material and labor estimation, cost control, progress reporting, work valuation, and payment statements, ensuring projects were properly completed and delivered.',
+        'At ETELEC, I applied my electrical engineering knowledge to industrial projects, combining technical coordination, project planning, cost estimation and stakeholder management. This experience strengthened my understanding of field operations, project execution and multidisciplinary collaboration.',
       image: 'etelec.jpg',
     },
     {
-      id: '05',
-      side: 'left',
+      id: '04',
+      side: 'right',
       type: 'work',
       typeLabel: '',
       icon: 'IconBriefcaseFilled',
@@ -203,13 +173,12 @@ export const JOURNEY = {
       subtitle: 'HannStar Display corporation',
       subtitleUrl: 'https://www.hannstar.com/',
       detail: 'Resident Engineer',
-      description: 'Serve as the technical and operational interface between supplier and customer, ensuring TFT/LCD product quality, production stability, and customer satisfaction. Lead quality issues through containment, 8D, root cause analysis, and corrective actions. Support new product introduction, industrial ramp-up, specification reviews, and display validation through cross-functional coordination.',
+      description: 'At HannStar Display Corporation, I represented an international automotive display supplier at Visteon, managing customer relations, field quality, technical investigations and cross-functional coordination. This role strengthened my expertise in automotive display technology, supplier representation and customer-focused problem-solving.',
       image: 'visteon.jpg',
     },
-    
-        {
-      id: '06',
-      side: 'right',
+    {
+      id: '05',
+      side: 'left',
       type: 'work',
       typeLabel: '',
       icon: 'IconBriefcaseFilled',
@@ -219,8 +188,8 @@ export const JOURNEY = {
       subtitleUrl: 'https://www.tianma.eu/',
       detail: 'Resident engineer',
       description:
-        'Support customer quality and operational activities for LCD display systems, managing customer complaints, technical investigations, and rejected material. Coordinate sorting, containment, and disposition activities, working with supplier and customer teams to resolve issues and maintain production continuity.',
-      image: 'etelec.jpg',
+        'At Tianma Microelectronics, I continued developing my expertise in automotive display technology, strengthening supplier representation, customer engagement and field quality management while handling technical challenges and coordinating with customer and supplier teams in a demanding automotive environment.',
+      image: 'visteon 1.jpg',
       current: true,
     },
   ],
@@ -231,65 +200,67 @@ export const CORE_EXPERTISE = {
   label: 'Core Expertise',
   number: '05',
   countLabel: '10 Capabilities',
-  headline: 'Leadership through structured responsibility.',
+  headline: 'Quality through structured responsibility.',
   intro:
-    'A structured approach to leadership built on accountability, technical understanding, and operational discipline connecting management, quality, operations, and engineering to solve complex challenges, align stakeholders, and deliver measurable results.',
+    'Combining customer relations, quality management and technical expertise to bridge engineering requirements, supplier commitments and customer expectations.',
   heroImage: 'management-hero.jpg',
   keywords: ['Coordinate', 'Align', 'Deliver'],
 
   // ═══ MANAGEMENT CAPABILITIES ═══
   management: {
-  capabilities: [
+capabilities: [
     {
-      title: 'International Representation',
+      title: 'Stakeholder Management',
       description:
-        'Representing technical interests in international customer and supplier environments, building trust and maintaining alignment across organizations.',
-      icon: 'Globe',
+        'Building and maintaining effective relationships with internal teams, customers, suppliers and management to align expectations and achieve shared goals.',
+      icon: 'Handshake',
     },
     {
-      title: 'Stakeholder & Relationship Management',
+      title: 'Customer Relationship Management',
       description:
-        'Aligning customers, suppliers, engineering teams, and operational stakeholders around priorities, expectations, and critical decisions.',
+        'Acting as a trusted customer interface, understanding customer needs, maintaining open communication and strengthening long-term business relationships.',
       icon: 'Users',
     },
     {
-      title: 'Quality Management',
+      title: 'Field Quality Assessment',
       description:
-        'Driving issues from identification through containment, root cause analysis, and closure, with a focus on performance and customer satisfaction.',
+        'Evaluating product and process quality in manufacturing environments, assessing defects, identifying quality risks and supporting appropriate corrective actions.',
       icon: 'ShieldCheck',
     },
     {
-      title: 'Operations & Execution',
+      title: 'Escalation & Crisis Management',
       description:
-        'Coordinating people, priorities, resources, and activities to maintain operational continuity and ensure effective, day-to-day execution.',
-      icon: 'Cog',
+        'Handling critical quality and operational situations, prioritizing urgent issues, coordinating immediate responses and driving resolution under high pressure.',
+      icon: 'AlertTriangle',
     },
     {
-      title: 'Project & Execution Management',
+      title: 'Cross-Functional Coordination',
       description:
-        'Turning requirements into structured actions, coordinated execution, and successful delivery across technical and operational environments.',
-      icon: 'Target',
+        'Connecting customer and supplier departments, coordinating engineering, quality, production and logistics teams to ensure effective issue resolution.',
+      icon: 'Network',
     },
     {
-      title: 'Problem Solving & Decision Support',
+      title: 'Customer Complaint Management',
       description:
-        'Analyzing complex situations, structuring information, and providing technical insight to support effective, informed business decisions.',
-      icon: 'Lightbulb',
+        'Managing customer complaints from initial assessment through investigation, corrective actions, follow-up and formal closure of each reported case.',
+      icon: 'MessageSquareWarning',
     },
     {
-      title: 'Continuous Improvement',
+      title: 'Operational Management',
       description:
-        'Identifying opportunities to improve processes, quality, and efficiency through structured initiatives and operational optimization.',
-      icon: 'TrendingUp',
+        'Organizing field activities, monitoring execution, managing priorities and ensuring that operational commitments and customer requirements are consistently met.',
+      icon: 'ClipboardList',
     },
     {
-      title: 'Display Technology',
+      title: 'Technical Judgment & Analysis',
       description:
-        'Technical understanding of TFT/LCD display systems, validation, and hardware/software interactions supporting engineering and quality decisions.',
-      icon: 'Monitor',
+        'Applying engineering knowledge and technical evidence to assess product behavior, investigate failures, evaluate risks and support informed decision-making.',
+      icon: 'Microscope',
     },
   ],
   },
+
+
 
   // ═══ LAYER 02 — TECHNICAL ═══
   technical: {
@@ -304,258 +275,222 @@ export const CORE_EXPERTISE = {
     heroImage: 'technical-hero.jpg',
     keywords: ['Analyze', 'Design', 'Implement', 'Optimize'],
     closing: 'The leverage behind the leadership.',
-
     domains: [
 {
-  id: 'software',
-  number: '01',
-  title: 'Software Engineering',
+  id: 'quality',
+  number: '05',
+  title: 'Quality Engineering',
   intro:
-    'Building scalable, reliable and efficient software solutions — from system architecture to deployment and maintenance.',
+    'Applying structured quality methods to assess risks, investigate failures, resolve customer issues and improve product and process performance.',
   capabilities: [
-    'Software Architecture',
-    'Application Development',
-    'Frontend Development',
-    'Backend Development',
-    'API Development & Integration',
-    'Database Design & Management',
-    'System Integration',
-    'Testing & Quality Assurance',
-    'Debugging & Troubleshooting',
-    'DevOps & CI/CD',
-    'Deployment & Release ',
-    'Software Optimization',
+    'Failure Analysis',
+    'Root Cause Analysis',
+    'Corrective and Preventive Action',
+    '8D Problem Solving',
+    'Failure Mode and Effects Analysis',
+    'SPC & MSA',
+    'Control Plans',
+    'Process Flow',
+    'Quality Assurance',
+    'Quality Control',
+    'PPAP/APQP',
+    'Quality Standards',
   ],
   tools: [
-    { name: 'Python', icon: 'Code' },
-    { name: 'JavaScript', icon: 'Braces' },
-    { name: 'TypeScript', icon: 'FileCode' },
-    { name: 'Java', icon: 'Coffee' },
-    { name: 'PHP', icon: 'FileCode' },
-    { name: 'Angular', icon: 'Atom' },
-    { name: 'React', icon: 'Atom' },
-    { name: 'Node.js', icon: 'Hexagon' },
-    { name: 'SQL/NOSQL', icon: 'Database' },
-    { name: 'Git', icon: 'GitBranch' },
-    { name: 'Docker', icon: 'Box' },
-    { name: 'REST API', icon: 'Network' },
+    { name: 'FTA', icon: 'FileText' },
+    { name: '5 Why / Ishikawa', icon: 'HelpCircle' },
+    { name: 'Poka-Yoke', icon: 'ShieldCheck' },
+    { name: '5S ', icon: 'ListChecks' },
+    { name: 'PDCA / Kaizen', icon: 'RefreshCw' },
+    { name: 'Lean / Six Sigma', icon: 'TrendingUp' },
+    { name: 'Gauge R&R', icon: 'Ruler' },
+    { name: 'IATF 16949', icon: 'FileSpreadsheet' },
+    { name: 'ISO 9001', icon: 'Network' },
+    { name: 'VDA 6.3', icon: 'Calculator' },
   ],
 },
 {
-  id: 'ai',
-  number: '02',
-  title: 'AI & Data Science',
+  id: 'display',
+  number: '04',
+  title: 'Display Technology',
   intro:
-    'Applying artificial intelligence and data-driven methods to solve real problems and support better decisions.',
+    'Understanding display architectures, electro-optical principles and semiconductor technologies to evaluate performance, investigate defects and support automotive display systems.',
   capabilities: [
-    'Machine Learning',
-    'Deep Learning',
-    'Data Analysis & Exploration',
-    'Data Preprocessing',
-    'Feature Engineering',
-    'Predictive Modeling',
-    'Computer Vision',
-    'Natural Language Processing',
-    'Generative AI',
-    'Model Evaluation & Optimization',
-    'Data Visualization',
-    'AI Model Integration',
+    'Active matrix Architecture',
+    'a-Si TFT Technology',
+    'LC Optics & Modulation',
+    'Electro-Optical Characteristics',
+    'RGB Color Filters',
+    'Polarization & BLU Topology',
+    'Matrix Addressing',
+    'In-Cell Touch Sensing',
+    'Display ICs & TDDI',
+    'CMOS & Mixed-Signal',
+    'Micro-Interconnects(Fan-Out / WLP)',
+    'Automotive Display sustems',
   ],
   tools: [
-    { name: 'Python', icon: 'Code' },
-    { name: 'TensorFlow', icon: 'Network' },
-    { name: 'PyTorch', icon: 'Flame' },
-    { name: 'Scikit-learn', icon: 'Cpu' },
-    { name: 'Pandas', icon: 'Table' },
-    { name: 'NumPy', icon: 'Calculator' },
-    { name: 'OpenCV', icon: 'Eye' },
-    { name: 'Hugging Face', icon: 'Bot' },
-    { name: 'Jupyter Notebook', icon: 'Notebook' },
-    { name: 'Matplotlib', icon: 'BarChart' },
-    { name: 'Seaborn', icon: 'Activity' },
-    { name: 'Power BI', icon: 'ChartColumn' },
-  ],
-},
-{
-  id: 'embedded',
-  number: '03',
-  title: 'Embedded Systems',
-  intro:
-    'Developing firmware and embedded software for real-time, resource-constrained systems.',
-  capabilities: [
-    'Embedded Development',
-    'Firmware Development',
-    'IoT Systems Development',
-    'Linux Applications',
-    'Microcontroller Programming',
-    'HW–SW Integration',
-    'Automotive Display Systems',
-    'Sensor Integration & Data Acquisition',
-    'Communication Protocols',
-    'Automotive Networks & ECU',
-    'Real-Time Operating (RTOS)',
-    'Debugging & Validation',
-  ],
-  tools: [
-    { name: 'C / C++', icon: 'Code' },
-    { name: 'Python', icon: 'FileCode' },
-    { name: 'QML / Qt', icon: 'Layout' },
-    { name: 'Linux/Powershell', icon: 'Terminal' },
-    { name: 'STM32 / ESP32', icon: 'Cpu' },
-    { name: 'FreeRTOS', icon: 'Settings' },
-    { name: 'MQTT / HTTP ', icon: 'Radio' },
-    { name: 'LVDS / GMSL', icon: 'Cable' },
-    { name: 'I²C / SPI / UART', icon: 'Network' },
-    { name: 'CAN / CAN FD', icon: 'Bus' },
-    { name: 'MATLAB / Simulink', icon: 'Calculator' },
-    { name: 'CANalyzer/CANoe', icon: 'Activity' },
+    { name: 'Optical Microscope', icon: 'Microscope' },
+    { name: 'Spectrophotometer', icon: 'Palette' },
+    { name: 'Luminance Meter', icon: 'Sun' },
+    { name: 'AOI', icon: 'ScanEye' },
+    { name: 'Display Test Jig', icon: 'MonitorCheck' },
+    { name: 'Probe Station', icon: 'CircleDot' },
+    { name: 'Parameter Analyzer', icon: 'Activity' },
+    { name: 'X-Ray Inspection', icon: 'Radiation' },
+    { name: 'FTIR/Raman', icon: 'Waves' },
+    { name: 'IEC 61747', icon: 'BookOpen' },
   ],
 },
 {
   id: 'hardware',
-  number: '04',
+  number: '03',
   title: 'Hardware Engineering',
   intro:
-    'Designing, analyzing and validating electronic hardware from concept to prototype.',
+    'Hardware design and Analyzing from electronic circuits, hardware architectures and electrical systems through engineering principles, component-level assessment, testing and validation.',
   capabilities: [
-    'Analog Electronics',
-    'Digital Electronics',
+    'Analog & Digital Electronics',
     'Power Electronics',
+    'Circuit Design & Analysis',
     'Microelectronics & Semiconductor',
-    'Electronic Circuit Design',
-    'Microprocessor&CPU',
     'PCB Development',
-    'Circuit Design',
-    'Component Analysis',
-    'TFT/LCD Display',
-    'Signal Integrity & High-Speed Interfaces',
+    'High-Speed Interfaces',
+    'Signal Integrity',
+    'Control & Regulation Systems',
+    'Actuators & Sensors',
+    'Mechanical-Electronic Integration',
+    'Electrical System & Power Distribution',
     'Testing & Failure Analysis',
   ],
   tools: [
     { name: 'Altium Designer', icon: 'Layout' },
-    { name: 'LTspice', icon: 'Activity' },
+    { name: 'MATLAB', icon: 'Calculator' },
     { name: 'Oscilloscope', icon: 'Activity' },
     { name: 'Digital Multimeter', icon: 'Ruler' },
     { name: 'Logic Analyzer', icon: 'BarChart' },
     { name: 'Spectrum Analyzer', icon: 'Radar' },
     { name: 'Bench Power Supply', icon: 'Zap' },
-    { name: 'Electronic Load', icon: 'Server' },
-    { name: 'JTAG / SWD Debug ', icon: 'Cable' },
-    { name: 'Signal Testing', icon: 'Monitor' },
     { name: 'Optical Measurement', icon: 'Eye' },
-    { name: 'AOI / SPI Inspection', icon: 'Search' },
+    { name: 'AutoCAD Electrical', icon: 'Ruler' },
+    { name: 'SolidWorks', icon: 'Box' },
   ],
 },
-      {
-        id: 'electrical',
-        number: '05',
-        title: 'Electrical & Network Eng.',
-        intro:
-          'Designing electrical systems and network infrastructure with attention to safety, reliability and performance.',
-        capabilities: [
-          'Electrical System Design',
-          'Electrical Installation',
-          'Power Distribution & Protection Systems',
-          'Lighting Design',
-          'Building Automation',
-          'Industrial Electrical Systems',
-          'Network Infrastructure',
-          'Network Design',
-          'Routing & Switching',
-          'Network Troubleshooting',
-          'Server Administration',
-          'S.P. System Design',
-          
-        ],
-        tools: [
-          { name: 'AutoCAD', icon: 'Ruler' },
-          { name: 'AutoCAD Electrical', icon: 'FileCode' },
-          { name: 'DIALux evo', icon: 'Lightbulb' },
-          { name: 'ETAP', icon: 'Zap' },
-          { name: 'EPLAN Electric P8', icon: 'Layout' },
-          { name: 'Schneider EcoStruxure', icon: 'Cpu' },
-          { name: 'Cisco Packet Tracer', icon: 'Network' },
-          { name: 'Cisco IOS', icon: 'Terminal' },
-          { name: 'Wireshark', icon: 'Eye' },
-          { name: 'Windows Server', icon: 'Server' },
-          { name: 'Linux Server', icon: 'Terminal' },
-          { name: 'VMware vSphere', icon: 'Box' },
-        ],
-      },
+{
+  id: 'embedded',
+  number: '02',
+  title: 'Embedded Systems',
+  intro:
+    'Understanding embedded architectures, firmware and real-time systems to support hardware-software integration, connected devices and automotive applications.',
+  capabilities: [
+    'Sensor Integration & Data Acquisition',
+    'Automotive Networks & ECU',
+    'Drivers & HAL',
+    'SoC & Firmware Development',
+    'Low-Level Embedded',
+    'Real-Time Operating System',
+    'HW/SW Integration',
+    'FuSa / BIST',
+    'Communication Interfaces & Protocols',
+    'Wireless Connectivity',
+    'IoT & Edge Computing',
+    'Edge AI & Computer Vision',  
+  ],
+  tools: [
+    { name: 'STM32 / ESP32', icon: 'Cpu' },
+    { name: 'I²C / SPI / UART', icon: 'Network' },
+    { name: 'CAN / CAN FD', icon: 'Bus' },
+    { name: 'LVDS / GMSL', icon: 'Cable' },
+    { name: 'CANalyzer / CANoe', icon: 'Activity' },
+    { name: 'FreeRTOS', icon: 'Settings' },
+    { name: 'C/C++ & Linux', icon: 'Code' },
+    { name: 'QML / Qt', icon: 'Layout' },
+    { name: 'MQTT / HTTP', icon: 'Radio' },
+    { name: 'Python', icon: 'FileCode' },
+  ],
+},
+{
+  id: 'software',
+  number: '01',
+  title: 'Computer Science',
+  intro:
+    'Developing software-driven solutions through programming, system architecture, artificial intelligence, data engineering and modern computing technologies.',
+  capabilities: [
+    'OS & Administration',
+    'Systems Programming',
+    'Virtualization',
+    'Cloud Computing',
+    'Data Analytics & Processing',
+    'AI & Machine Learning',
+    'Software Architecture & OOP',
+    'Full-Stack Development',
+    'API Development',
+    'DB Engineering',
+    'Cybersecurity Fundamentals',
+    'DevOps & CI/CD',
+  ],
+  tools: [
+    { name: 'Python/Java', icon: 'Code' },
+    { name: 'JavaScript/TypeScript', icon: 'Braces' },
+    { name: 'Spring Boot', icon: 'Leaf' },
+    { name: 'Angular/React', icon: 'Atom' },
+    { name: 'Node.js', icon: 'Hexagon' },
+    { name: 'SQL / NoSQL', icon: 'Database' },
+    { name: 'Git/Docker', icon: 'GitBranch' },
+    { name: 'TensorFlow/PyTorch', icon: 'Network' },
+    { name: 'Pandas / NumPy', icon: 'Table' },
+    { name: 'Power BI', icon: 'ChartColumn' },
+  ],
+},
     ],
   },
 };
 
 export const IMPACT = {
 
-label: 'Impact',
-headline: 'Driving Results Through Leadership and Execution.',
+label: 'Projects',
+headline: 'Engineering Ideas Into Real-World Solutions',
 intro:
-  'From international supplier representation to industrial project delivery, I coordinate people, technical activities, and operational priorities to resolve challenges, ensure execution, and deliver results.',
+  'From automotive displays to industrial systems and intelligent applications, these projects showcase my engineering expertise and ability to turn technical challenges into practical solutions.',
 tagline: [
   '',
 ],
 
 cards: [
   {
-    title: 'Renault 3.5" Display',
+    title: 'Renault – Petrol Instrument Cluster',
     context: [
       { name: 'HannStar', url: 'https://www.hannstar.com/' },
       { name: 'Visteon Tunisia', url: 'https://www.visteon.com/' }
     ],
     image: 'renault-3-5.jpg',
-    challenge:
-      'HannStar 3.5-inch TFT-LCD display for high-volume Renault automotive production. Recurring customer complaints and escalated defects disrupted operations, requiring urgent containment and close customer–supplier coordination.',
-    leadership:
-      'Coordinating stakeholders to resolve quality issues and ensure production continuity.',
+    description:
+      'Supported field quality monitoring of HannStar 3.5-inch TFT-LCD modules integrated into Renault petrol instrument clusters at Visteon. Activities included defect assessment, customer complaint handling, technical investigations, containment coordination and sorting supervision to support production quality.',
+    keyArea:
+      'Field Quality Monitoring | Customer Complaint Management | Failure Analysis | Defect Assessment & Containment | Sorting Operations | Production Quality',
   },
   {
-    title: 'Renault 5" Display',
-    context: [
-      { name: 'HannStar', url: 'https://www.hannstar.com/' },
-      { name: 'Visteon Tunisia', url: 'https://www.visteon.com/' }
-    ],
-    image: 'renault-5.jpg',
-    challenge:
-      'HannStar 5-inch TFT-LCD display for high-volume Renault automotive production. Recurring customer quality complaints required structured investigations, standard 8D problem-solving, and strict corrective-action follow-up.',
-    leadership:
-      'Applying structured problem-solving to drive complaint resolution and corrective actions.',
-  },
-  {
-    title: 'Renault 10.1" Display',
+    title: 'Renault – Center Touchscreen Display',
     context: [
       { name: 'HannStar', url: 'https://www.hannstar.com/' },
       { name: 'Visteon Tunisia', url: 'https://www.visteon.com/' }
     ],
     image: 'renault-10-1.jpg',
-    challenge:
-      'HannStar 10.1-inch TFT-LCD display for high-volume Renault automotive production. Recurring quality issues, software updates, and processor design changes required technical coordination and design validation follow-up.',
-    leadership:
-      'Aligning engineering and quality teams on software changes and technical validation.',
+    description:
+      'Supported customer quality activities for HannStar 10.1-inch In-Cell Touch display modules integrated into Renault center display systems at Visteon. Work included complaint handling, technical investigations, software update follow-up, processor design-change coordination and validation follow-up with customer teams.',
+    keyArea:
+      'Field Quality Monitoring | Customer Complaint Management | Failure Analysis | Defect Assessment & Containment | Sorting Operations | Production Quality',
   },
   {
-    title: 'Stellantis 10.25" Display',
+    title: 'Stellantis – Petrol Instrument Cluster',
     context: [
       { name: 'Tianma', url: 'https://www.tianma.eu/' },
       { name: 'Visteon Tunisia', url: 'https://www.visteon.com/' }
     ],
     image: 'stellantis-10-25.jpg',
-    challenge:
-      'Tianma 10.25-inch TFT-LCD display for high-volume Stellantis automotive production. A customer quality crisis involving escalated defects required urgent sorting, technical analysis, and customer–supplier coordination.',
-    leadership:
-      'Leading urgent crisis coordination between customer and supplier teams to stabilize production.',
-  },
-  {
-    title: 'Stellantis 7" Display',
-    context: [
-      { name: 'Tianma', url: 'https://www.tianma.eu/' },
-      { name: 'Visteon Tunisia', url: 'https://www.visteon.com/' }
-    ],
-    image: 'tianma-7.jpg',
-    challenge:
-      'Tianma 7-inch TFT-LCD display for high-volume automotive production. Recurring customer quality issues required technical investigation, complaint follow-up, and customer–supplier coordination to support resolution.',
-    leadership:
-      'Coordinating technical investigation and complaint resolution across customer and supplier teams.',
+    description:
+      'Supported customer-facing quality activities for Tianma 10.25-inch display modules integrated into Stellantis instrument clusters at Visteon. Work focused on field quality monitoring, product assessment, technical issue follow-up and coordination between customer and supplier teams to support production quality.',
+    keyArea:
+      'Field Quality Monitoring | Customer Complaint Management | Defect Assessment & Containment | Sorting Operations | Production Quality',
   },
   {
     title: 'Sorting Operations',
@@ -564,34 +499,78 @@ cards: [
       { name: 'Visteon Tunisia', url: 'https://www.visteon.com/' }
     ],
     image: 'sorting-operations.jpg',
-    challenge:
-      'Customer sorting operations requiring direct site supervision, control-method verification, customer communication, and sorting activity coordination to maintain operational control and meet requirements.',
-    leadership:
-      'Coordinating site sorting operations, verifying control methods, and maintaining customer alignment.',
+    description:
+      'Coordinated customer-site sorting operations to maintain product quality and production continuity. Responsibilities included supervising inspection activities, verifying control methods, aligning customer and supplier teams, monitoring sorting progress and supporting consistent execution of agreed quality requirements.',
+    keyArea:
+      'Sorting Operations Coordination | On-Site Supervision | Inspection Method Verification | Customer-Supplier Coordination | Quality Control | Progress Monitoring',
   },
   {
-    title: 'MISFAT Plant Electrical',
+    title: 'TFT-LCD Bench Testing System',
+    context: [
+      { name: 'Automate', url: '#' }
+    ],
+    image: 'Bench.jpg',
+    description:
+      'Developed a LCM testing system combining electronic measurement with embedded test control to power, evaluate and diagnose display modules. The system supported electrical measurements, automated testing and failure detection, with results linked to the sorting application.',
+    keyArea:
+      'Electronic Circuit Design | Embedded Test Control | TFT-LCD Light-Up | Electrical Measurement | Automated Testing | Failure Detection & Diagnostics',
+  },
+  {
+    title: 'Complaint Management Application',
+    context: [
+      { name: 'Industrial Quality Management ', url: '#' }
+    ],
+    image: '2.jpg',
+    description:
+      'Developed an application to centralize sorting operations and customer complaint management. Features included complaint registration, inspection progress tracking, action monitoring and reporting, improving operational visibility, and helping quality teams coordinate activities through a shared workflow.',
+    keyArea:
+      'Complaint Registration | Sorting Progress Tracking | Inspection Management | Corrective-Action Monitoring | Operational Reporting | Quality Data Management',
+  },
+  {
+    title: 'AI-Integrated Industrial ERP',
+    context: [
+      { name: 'Industrial ', url: '#' }
+    ],
+    image: '3.jpg',
+    description:
+      'Developed an AI-integrated industrial ERP solution combining business process management, operational data and inventory control. Predictive inventory capabilities supported demand forecasting, stock monitoring and resource planning, helping organize information and provide a stronger operational decisions.',
+    keyArea:
+      'Industrial ERP | Business Process Management | Inventory Management | Predictive Analytics | Demand Forecasting | Operational Data Management',
+  },
+  {
+    title: 'MEL 21 – Autonomous Mobile Robot',
+    context: [
+      { name: 'Autonomous Navigation, ', url: '#' }
+    ],
+    image: 'ros2-robot.jpg',
+    description:
+      'Developed an autonomous mobile robotics project integrating navigation, environmental perception and object manipulation. The system combined mapping and path planning with object detection, recognition and localization, alongside robotic grasping and handling, to demonstrate autonomous operation.',
+    keyArea:
+      'Autonomous Navigation | Environment Mapping | Path Planning | Object Detection & Recognition | Object Localization | Robotic Grasping & Handling',
+  },
+  {
+    title: 'MISFAT – Industrial Plant',
     context: [
       { name: 'ETELEC', url: '#' },
       { name: 'MISFAT', url: '#' }
     ],
     image: 'misfat-project.jpg',
-    challenge:
-      'Electrical project delivery for the MISFAT industrial plant, covering the complete lifecycle from electrical design to final delivery with on-site coordination with the customer and other contractors to ensure execution.',
-    leadership:
-      'Coordinating electrical project delivery across the full lifecycle and aligning with multiple contractors.',
+    description:
+      'Contributed to electrical and network infrastructure delivery for the MISFAT industrial plant, supporting technical design, installation coordination and on-site execution. Coordinated with customer representatives and contractors to align activities, monitor progress and support reliable project delivery.',
+    keyArea:
+      'Electrical System Design | Network Infrastructure | Electrical Installation | Network Deployment | Protection Systems | Project Coordination',
   },
   {
-    title: 'Smart Military Building',
+    title: 'Smart Military Building ',
     context: [
       { name: 'ETELEC', url: '#' },
-      { name: 'Air force', url: '#' }
+      { name: 'Air Force Facility', url: '#' }
     ],
     image: 'smart-military-building.jpg',
-    challenge:
-      'Electrical project delivery for a smart military facility, covering the full lifecycle from electrical design to commissioning. Required coordination with other contractors, building automation integration, and security compliance.',
-    leadership:
-      'Coordinating electrical delivery across contractors and disciplines to ensure integration and security.',
+    description:
+      'Contributed to electrical, network and integrated building systems delivery for a smart military facility, supporting technical design, installation and commissioning. Coordinated contractors across disciplines and supported integration of building automation, fire detection, access control and protection systems.',
+    keyArea:
+      'Electrical System Design | Network Infrastructure | Building Automation | Fire Detection Systems | Access Control & Security | Protection Systems',
   },
 ],
 

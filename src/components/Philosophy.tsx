@@ -11,7 +11,7 @@ export function Philosophy() {
   return (
     <section id="about" className="relative py-6 md:py-8">
       <div className="container-main">
-        <div className="grid gap-5 sm:gap-16 lg:grid-cols-[1fr_1.35fr] lg:gap-20">
+        <div className="grid gap-5 sm:gap-16 lg:grid-cols-[1fr_1.7fr] lg:gap-8">
           {/* ─── LEFT — Philosophy ─── */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -63,7 +63,7 @@ export function Philosophy() {
                   pb-2
                   [scrollbar-width:none] [&::-webkit-scrollbar]:hidden
                   sm:grid sm:grid-cols-2 sm:gap-3 sm:overflow-visible sm:pb-0
-                  lg:grid-cols-3
+                  lg:grid-cols-2
                 "
               >
                 {cards.map((card, i) => {

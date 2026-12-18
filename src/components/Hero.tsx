@@ -59,7 +59,7 @@ export function Hero() {
                 transition={{ duration: 1, delay: 0.7, ease: [0.16, 1, 0.3, 1] }}
                 className="block text-[clamp(2rem,5vw,4.25rem)] text-white"
               >
-                Leadership First.
+                Quality Engineer
               </motion.span>
               <motion.span
                 initial={{ opacity: 0, y: 30 }}
@@ -67,7 +67,7 @@ export function Hero() {
                 transition={{ duration: 1, delay: 0.9, ease: [0.16, 1, 0.3, 1] }}
                 className="block text-[clamp(1.5rem,3.75vw,3.25rem)] text-silver-gradient"
               >
-                Engineering as Leverage.
+                Technical Expertise
               </motion.span>
             </h1>
 
@@ -76,13 +76,9 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.8 }}
-            className="mb-3 max-w-2xl text-base leading-[1.7] text-text-secondary md:text-lg"
+            className="mb-8 max-w-2xl text-base leading-[1.7] text-text-secondary md:text-lg"
           >
-            I bring together operational coordination, industrial quality and
-            international supplier representation with a strong foundation in
-            electrical & electronic engineering and software engineering, enabling
-            me to align stakeholders, navigate complex challenges and turn technical
-            understanding into effective action.
+            I bridge international supplier representation, automotive quality engineering and technical problem-solving. Combining industrial field experience with engineering expertise, I drive customer quality, coordinate complex investigations and connect technical solutions with operational objectives.
           </motion.p>
 
           {/* Current Role Block */}
@@ -156,12 +152,12 @@ export function Hero() {
       transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
     >
       {/* Mouse outline */}
-      <div className="relative h-5 w-3 rounded-full border border-current">
+      <div className="relative h-8 w-5 rounded-full border border-current">
         {/* Animated scroll wheel dot */}
         <motion.div
           animate={{ y: [2, 6, 2], opacity: [1, 0.3, 1] }}
           transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
-          className="absolute left-1/2 top-0 h-1 w-0.5 -translate-x-1/2 rounded-full bg-current"
+          className="absolute left-1/2 top-0 h-2 w-1 -translate-x-1/2 rounded-full bg-current"
         />
       </div>
     </motion.div>
