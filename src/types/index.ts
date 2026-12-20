@@ -10,9 +10,10 @@ export interface HeroStripItem {
 
 export interface Testimonial {
   quote: string;
-  author: string;
+  name: string;
   role: string;
   company: string;
+  initials: string;
 }
 
 export interface Stat {

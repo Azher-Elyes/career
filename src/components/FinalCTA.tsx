@@ -61,7 +61,7 @@ export function FinalCTA() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="mx-auto mb-10 max-w-lg text-base leading-[1.7] text-text-secondary md:text-lg"
         >
-          Open to  opportunities, professional collaborations, and meaningful conversations with industry leaders.
+          Always open to connecting with industry professionals, exchanging ideas, and exploring opportunities for collaboration.
         </motion.p>
 
         {/* CTA & Footer tag */}

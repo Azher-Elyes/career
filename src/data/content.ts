@@ -575,28 +575,103 @@ cards: [
 ],
 
 };
-export const TESTIMONIALS = [
+export const TESTIMONIALS: Testimonial[] = [
   {
-    quote: "Elyes has a rare ability to bridge the gap between deep technical engineering and operational execution. His leadership during the Visteon ramp-up was instrumental in maintaining our quality standards.",
-    name: "Sarah Jenkins",
-    role: "Operations Director",
-    company: "Visteon",
-    initials: "SJ"
+    quote:
+      "Elyes demonstrated the ability to handle critical customer situations with composure and responsibility. His ability to prioritize issues, facilitate communication and drive follow-up under pressure was a valuable asset to our collaboration.",
+    name: 'Zhang Yan',
+    role: 'Customer Quality Engineer',
+    company: 'Tianma Microelectronics',
+    initials: 'ZY',
   },
   {
-    quote: "Working with him on the autonomous robot project was seamless. He doesn't just write code; he understands the hardware constraints and how to build systems that actually work in the real world.",
-    name: "Karim Ben Ali",
-    role: "Senior Software Engineer",
-    company: "ETELEC",
-    initials: "KB"
+    quote:
+      "Elyes demonstrated a strong ability to approach product issues through technical assessment and evidence-based analysis. His understanding of display products and attention to detail supported constructive collaboration on field quality matters.",
+    name: 'Aymen Chebbi',
+    role: 'Advanced Quality Engineer',
+    company: 'Visteon',
+    initials: 'AC',
   },
   {
-    quote: "A reliable and structured leader. When we faced critical supply chain disruptions, Elyes coordinated perfectly between the factory floor and our international suppliers to resolve issues fast.",
-    name: "Mei Lin",
-    role: "Supply Chain Manager",
-    company: "Tianma Microelectronics",
-    initials: "ML"
-  }
+    quote:
+      "As HannStar's Resident Engineer at Visteon, Elyes was our direct supplier contact on customer-site quality matters. His accessibility, responsiveness and understanding of customer requirements made collaboration effective.",
+    name: 'Samir Mkaidia',
+    role: 'Supplier Quality Engineer',
+    company: 'Visteon',
+    initials: 'SM',
+  },
+  {
+    quote:
+      "Elyes played an important role in supporting HannStar's automotive display activities at Visteon. His presence at the customer site gave valuable visibility into production conditions, requirements and ongoing technical topics.",
+    name: 'CM Sung',
+    role: 'Project Manager',
+    company: 'HannStar Display Corporation',
+    initials: 'CS',
+  },
+  {
+    quote:
+      "Elyes demonstrated a structured and technically grounded approach to customer quality issues. His ability to connect field observations with supplier-side analysis contributed to more effective investigations and issue resolution.",
+    name: 'Joshua Su',
+    role: 'Senior Customer Quality Engineer',
+    company: 'HannStar Display Corporation',
+    initials: 'JS',
+  },
+  {
+    quote:
+      "Elyes represented HannStar at Visteon's manufacturing site as a direct interface between customer and supplier teams. His ability to work within the customer's environment helped strengthen communication and support timely resolution.",
+    name: 'Kimshao',
+    role: 'Customer Quality Engineer',
+    company: 'HannStar Display Corporation',
+    initials: 'K',
+  },
+  {
+    quote:
+      "Elyes demonstrated strong technical expertise, and a structured approach to problem-solving at 4-CE. His ability to investigate defects and apply effective quality methods made him a valuable collaborator. His technical judgment to quality stood out.",
+    name: 'Marouen Charrabi',
+    role: 'Quality Control & Sorting Colleague',
+    company: '4-CE',
+    initials: 'MC',
+  },
+  {
+quote:
+  "Elyes demonstrated solid technical knowledge, a proactive attitude and good coordination skills throughout his work at ETELEC. His ability to adapt to field requirements and work effectively with different stakeholders was consistently evident.",
+    name: 'Onsa Benstolta',
+    role: 'Project Manager',
+    company: 'ETELEC',
+    initials: 'OB',
+  },
+  {
+    quote:
+      "Elyes demonstrated strong engineering capabilities, analytical thinking and a proactive approach through his MEL 21 graduation project and his experience at ETELEC. His versatility and commitment reflect real potential as an engineer.",
+    name: 'Afif Sadok Souabni',
+    role: 'General Director',
+    company: 'ETELEC',
+    initials: 'AS',
+  },
+  {
+    quote:
+      "Elyes worked on the MEL 21 autonomous mobile robotics project with strong engineering skills and problem-solving abilities. His commitment and ability to learn independently reflected great potential as an engineer.",
+    name: 'Fethi Jdey',
+    role: 'Engineering Mentor',
+    company: 'ETELEC',
+    initials: 'FJ',
+  },
+{
+  quote:
+    "Elyes demonstrated a proactive mindset and analytical thinking during his internship at Corail Technology. His commitment, adaptability and willingness to learn made him special, and I wish him continued success in his professional journey.",
+  name: 'Anis Belgacem',
+  role: 'Project Manager',
+  company: 'Corail Technology',
+  initials: 'AB',
+},
+{
+  quote:
+    "Elyes demonstrated strong technical curiosity, a proactive attitude and a genuine willingness to learn during his internship. His understanding to technical challenges made a positive impression, and he has the potential to grow into a capable engineer.",
+  name: 'Mohamed Chebbi',
+  role: 'General Director',
+  company: 'ETGEI',
+  initials: 'MC',
+},
 ];
 export const STATS: Stat[] = [];
 

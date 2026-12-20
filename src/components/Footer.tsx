@@ -94,7 +94,7 @@ export function Footer() {
             </div>
 
             <p className="text-left text-sm leading-relaxed text-text-muted lg:max-w-sm">
-              An engineering professional focused on leadership, quality, and operational bringing technical understanding.
+              An engineering professional bridging technical expertise, quality management, and operational execution to solve challenges, align teams, and create value.
             </p>
           </motion.div>
 
@@ -138,12 +138,7 @@ export function Footer() {
               value={CONTACT.email}
               href={`mailto:${CONTACT.email}`}
             />
-            <ContactCard
-              icon={<Globe className="h-4 w-4" />}
-              label="freelancer"
-              value={CONTACT.website}
-              href={CONTACT.websiteUrl}
-            />
+
             <ContactCard
               icon={<FileText className="h-4 w-4" />}
               label="Curriculum Vitae"

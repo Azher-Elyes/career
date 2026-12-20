@@ -84,6 +84,7 @@ const TOOL_ICONS = {
   Waves: Icons.Waves,
   BookOpen: Icons.BookOpen,
 } as const;
+
 export function CoreExpertise() {
   const [activeDomainIdx, setActiveDomainIdx] = useState(0);
   const activeDomain = CORE_EXPERTISE.technical.domains[activeDomainIdx];
@@ -177,7 +178,7 @@ export function CoreExpertise() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-80px' }}
                 transition={{ duration: 0.9, delay: 0.5 }}
-                className="mt-8 max-w-lg text-base leading-[1.7] text-text-secondary"
+                className="mt-8 max-w-2xl text-base leading-[1.7] text-text-secondary"
               >
                 {CORE_EXPERTISE.intro}
               </motion.p>
