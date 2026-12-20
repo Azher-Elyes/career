@@ -17,7 +17,6 @@ export default function App() {
   return (
     <>
       <ScrollProgress />
-      <IntroSequence />
       <Navbar />
       <main className="noise-overlay">
         <Hero />

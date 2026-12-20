@@ -52,14 +52,14 @@ export function Hero() {
         <div className="max-w-4xl">
           
           {/* Headline — Large, cinematic */}
-            <h1 className="mb-10 font-light leading-[1.04] tracking-[-0.035em]">
+            <h1 className="mb-10 font-light leading-[1.14] tracking-[-0.035em]">
               <motion.span
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1, delay: 0.7, ease: [0.16, 1, 0.3, 1] }}
                 className="block text-[clamp(2rem,5vw,4.25rem)] text-white"
               >
-                Quality Engineer
+                Resident Engineer
               </motion.span>
               <motion.span
                 initial={{ opacity: 0, y: 30 }}
@@ -67,7 +67,6 @@ export function Hero() {
                 transition={{ duration: 1, delay: 0.9, ease: [0.16, 1, 0.3, 1] }}
                 className="block text-[clamp(1.5rem,3.75vw,3.25rem)] text-silver-gradient"
               >
-                Technical Expertise
               </motion.span>
             </h1>
 

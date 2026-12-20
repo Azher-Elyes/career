@@ -11,7 +11,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'About', href: '#about' },
   { label: 'Journey', href: '#journey' },
   { label: 'Expertise', href: '#expertise' },
-  { label: 'Impact', href: '#impact' },
+  { label: 'Projects', href: '#impact' },
   { label: 'Collaboration', href: '#testimonials' }, // ✅ Added here
   { label: 'Contact', href: '#contact' },
 ];
