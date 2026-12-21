@@ -59,7 +59,7 @@ export function Hero() {
                 transition={{ duration: 1, delay: 0.7, ease: [0.16, 1, 0.3, 1] }}
                 className="block text-[clamp(2rem,5vw,4.25rem)] text-white"
               >
-                Resident Engineer
+                Quality Representative
               </motion.span>
               <motion.span
                 initial={{ opacity: 0, y: 30 }}
